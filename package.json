@@ -1,0 +1,21 @@
+{
+  "name": "spin-wheel-bot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@discordjs/builders": "^1.14.1",
+    "canvas": "^3.2.3",
+    "discord.js": "^14.26.3",
+    "dotenv": "^17.4.2",
+    "gif-encoder-2": "^1.0.5",
+    "ms": "^2.1.3"
+  }
+}
